@@ -1,45 +1,59 @@
 {
 	"folders": [
 		{
+			"name": "utils",
 			"path": "."
 		},
 		{
-			"path": "uniq"
-		},
-		{
+			"name": "AddIni",
 			"path": "AddIni"
 		},
 		{
-			"path": "addproperties"
-		},
-		{
-			"path": "cut"
-		},
-		{
-			"path": "sort"
-		},
-		{
+			"name": "AppendIni",
 			"path": "AppendIni"
 		},
 		{
+			"name": "addproperties",
+			"path": "addproperties"
+		},
+		{
+			"name": "cut",
+			"path": "cut"
+		},
+		{
+			"name": "grep",
 			"path": "grep"
 		},
 		{
+			"name": "ini_to_properties",
 			"path": "ini_to_properties"
 		},
 		{
+			"name": "rust_synch",
 			"path": "rust_synch"
 		},
 		{
+			"name": "SearchAndInsert",
 			"path": "SearchAndInsert"
 		},
 		{
+			"name": "SearchAndReplace",
 			"path": "SearchAndReplace"
 		},
 		{
+			"name": "sort",
+			"path": "sort"
+		},
+		{
+			"name": "uniq",
+			"path": "uniq"
+		},
+		{
+			"name": "wait",
 			"path": "wait"
 		},
 		{
+			"name": "wc",
 			"path": "wc"
 		}
 	]
